@@ -95,7 +95,7 @@ mode = "light"
 source = "custom"
 
     [theme.templates]
-    builtin_ids = [ "umbriel" ]
+    builtin_ids = [ "umbriel", "luciole" ]
 
 [wallpaper]
 directory = "/home/kevinzehnder/wallpapers"
