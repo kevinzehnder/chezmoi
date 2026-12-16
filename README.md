@@ -8,8 +8,10 @@ and two purpose-specific profiles:
 - **`server`** — minimal terminal configuration for Debian/Ubuntu and
   RHEL/AlmaLinux/Rocky servers.
 - **`workstation`** — Arch Linux development environment. Its optional
-  **desktop overlay** supplies Niri, Noctalia, Kitty, Ghostty, and graphical
-  user services.
+  **desktop overlay** supplies Niri, Umbriel, Noctalia, Kitty, Ghostty, and graphical
+  user services. Umbriel includes its config/helpers and portal configuration;
+  Noctalia includes persistent preferences and the CPU-budget-patched local
+  Umbriel Keybinds plugin (see its `LOCAL-PATCH.md`). Runtime caches are not tracked.
 
 A remote development LXC such as Hicks uses `workstation` with the desktop
 overlay disabled. Archtower uses the desktop overlay. Server and workstation

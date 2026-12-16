@@ -1,0 +1,127 @@
+config_version = 20
+
+[bar.main]
+center = [ "workspaces", "widget" ]
+end = [
+    "screen-recorder",
+    "umbriel-keybinds",
+    "syncthing",
+    "tray",
+    "notifications",
+    "battery",
+    "volume",
+    "theme-toggle",
+    "control-center",
+    "group:g1",
+    "session"
+]
+font_family = "IosevkaTerm NF"
+font_weight = 700
+start = [ "launcher", "umbriel-companion", "media" ]
+
+    [[bar.main.capsule_group]]
+    accordion = false
+    accordion_direction = "end"
+    enabled = true
+    fill = "surface"
+    foreground = "on_surface"
+    id = "g1"
+    members = [ "date", "clock" ]
+    opacity = 0.8500000238418579
+    padding = 10.0
+    radius = 8.0
+
+[dock]
+show_dots = true
+
+[lockscreen_widgets]
+enabled = false
+schema_version = 2
+widget_order = [ "lockscreen-login-box@DP-2" ]
+
+    [lockscreen_widgets.grid]
+    cell_size = 16
+    major_interval = 4
+    visible = true
+
+    [lockscreen_widgets.widget."lockscreen-login-box@DP-2"]
+    box_height = 196.0
+    box_width = 810.0
+    cx = 1920.0
+    cy = 1418.0
+    output = "DP-2"
+    placement_height = 1600.0
+    placement_width = 3840.0
+    rotation = 0.0
+    type = "login_box"
+
+        [lockscreen_widgets.widget."lockscreen-login-box@DP-2".settings]
+        background_color = "surface_container"
+        background_opacity = 0.88
+        background_radius = 12.0
+        center_password_text = false
+        input_opacity = 1.0
+        input_radius = 6.0
+        layout = "regular"
+        show_caps_lock = true
+        show_keyboard_layout = true
+        show_login_button = true
+        show_media = true
+        show_session_buttons = true
+        show_unlock_hint = true
+        show_weather = true
+
+[plugin_settings."thepunkoff/pomodoro"]
+auto-start-breaks = true
+long-break-duration = 24
+sessions-before-long-break = 2
+short-break-duration = 15
+use-bundled-alarm-sound = true
+work-duration = 45
+
+[plugins]
+enabled = [
+    "thepunkoff/pomodoro",
+    "noctalia/screen_recorder",
+    "noctalia/notes",
+    "rylos/syncthing",
+    "local/umbriel-keybinds",
+    "noctalia/umbriel-companion"
+]
+
+[theme]
+custom_palette = "Solarized"
+mode = "light"
+source = "custom"
+
+    [theme.templates]
+    builtin_ids = [ "umbriel" ]
+
+[wallpaper]
+directory = "/home/kevinzehnder/wallpapers"
+
+    [wallpaper.default]
+    path = "/home/kevinzehnder/wallpapers/light01.png"
+
+    [wallpaper.last]
+    path = "/home/kevinzehnder/wallpapers/light01.png"
+
+    [wallpaper.monitors.DP-2]
+    path = "/home/kevinzehnder/wallpapers/light01.png"
+
+[widget]
+syncthing = { type = "rylos/syncthing:bar" }
+umbriel-keybinds = { type = "local/umbriel-keybinds:bar" }
+
+    [widget.media]
+    art_size = 20
+    hide_when_no_media = true
+    max_length = 400
+    title_scroll = "on_hover"
+
+    [widget.umbriel-companion]
+    show_layout_name = true
+    type = "noctalia/umbriel-companion:bar"
+
+    [widget.widget]
+    type = "thepunkoff/pomodoro:widget"

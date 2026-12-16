@@ -57,6 +57,8 @@ packages:
     desktop:
       - evince
       - niri
+      - umbriel
+      - xdg-desktop-portal-umbriel
       - rofi
       - wl-clipboard
       - xdg-desktop-portal

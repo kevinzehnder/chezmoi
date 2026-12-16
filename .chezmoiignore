@@ -39,7 +39,11 @@ README.md
 .config/ghostty
 .config/kitty
 .config/niri
+.config/umbriel
 .config/noctalia
+.config/xdg-desktop-portal/umbriel-portals.conf
+.local/share/noctalia/plugins/umbriel-keybinds-local
+.local/state/noctalia/settings.toml
 .local/bin/apply-icc-vcgt-wayland.sh
 .local/bin/lock-on-sleep.sh
 .local/bin/noctalia-sync-gtk-theme.sh
